@@ -1,0 +1,45 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# The local MySQL server that src/setup_mysql.py creates
+/.local/
+
+# Raw data (444 MB). README.md says where to get it.
+/data/raw/
+*.zip
+
+# Working notes: research, drafts, code review, QA runs, and tidy-up plans
+/.tidy/
+/research/
+/deep-research/
+/dataset-search/
+/chat-history/
+/design/
+/code-review/
+/qa/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local settings and logs
+.claude/
+*.local
+*.local.*
+*.log
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
